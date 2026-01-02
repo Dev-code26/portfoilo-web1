@@ -1,0 +1,59 @@
+/* .table-view {
+  background-color: #f8f3ec;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px 40px;
+  padding: 60px 100px;
+}
+
+.table-card {
+  text-align: left;
+}
+
+.table-number {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.table-icon {
+  font-size: 40px;
+  color: #c2b7a6;
+  margin-bottom: 10px;
+}
+
+.table-title {
+  font-size: 22px;
+  font-style: italic;
+  color: #b5ab9d;
+  margin-bottom: 10px;
+  font-family: "Georgia", serif;
+}
+
+.table-text {
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 320px;
+} */
+
+/* Tablet (2 columns) */
+@media screen and (max-width: 1024px) {
+  .table-view {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 50px 60px;
+    gap: 40px 30px;
+  }
+}
+
+/* Mobile (1 column) */
+@media screen and (max-width: 600px) {
+  .table-view {
+    grid-template-columns: 1fr;
+    padding: 40px 30px;
+    gap: 30px;
+  }
+  .table-text {
+    max-width: 100%;
+  }
+}

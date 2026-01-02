@@ -1,0 +1,139 @@
+.side-heading-1{
+  padding: 12vh 6vh 0 6vh;
+  font-size: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: blue; */
+}
+/* =============================
+    OPTION BUTTON STYLES (New Interactive Button)
+============================= */
+
+/* Container to center the button(s) horizontally, aligning with .side-heading-1 */
+.option-button-container {
+    /* Uses flex to center elements horizontally */
+    display: flex;
+    justify-content: center; /* Centers the button horizontally */
+    align-items: center;
+    gap: 20px; 
+    /* Add padding for vertical separation from the content above and below */
+    padding: 20px 6vh 40px 6vh; 
+}
+
+/* The wrapper handles cursor logic and provides a stable hover target */
+.option-button-wrapper {
+    display: inline-block; /* Essential to wrap the content and not stretch */
+    cursor: pointer;
+}
+
+.option-button {
+    /* Base Button Styling (Outlined State) */
+    padding: 12px 30px; 
+    font-family: inherit; /* Inherits the font from the main page */
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: center;
+    /* Shape and Border */
+    border-radius: 50px; /* Pill shape */
+    /* Initial state: dashed outline */
+    border: 2px dashed #000; 
+    color: #000;             
+    background-color: transparent; 
+    
+    /* Animation Transition for smooth change */
+    transition: background-color 0.4s ease, color 0.4s ease, border 0.4s ease;
+}
+
+/* Hover State (Filled State) */
+.option-button-wrapper:hover .option-button {
+    /* Fill the button */
+    background-color: #000; 
+    color: #fff;              /* Text turns white */
+    
+    /* Change border to solid to match the filled look */
+    border: 2px solid #000; 
+}
+.option-button.is-active{
+    background-color: #000;
+    color: #fff;
+    border: 2px solid #000;
+}
+.images-tab-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+  margin: 0 auto;
+  padding: 6vh;
+  background-color: #ebe5dc;
+  /* background-color: #a86706; */
+}
+
+.ii {
+  height: auto;
+  overflow: hidden;
+  width: 100%;
+  ;
+}
+
+.ii img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: flex;
+  overflow: hidden;
+  transition: transform 0.4s ease-in-out;
+  transform-origin: center;
+}
+
+.ii img:hover {
+  transform: scale(1.1);
+}
+
+
+/* -----------------------------
+   RESPONSIVE MEDIA QUERIES
+----------------------------- */
+
+/* Tablet View (Max-width 1024px) */
+@media (max-width: 1024px) {
+    /* Adjust grid gap and padding for tablets */
+
+  
+    .images-tab-1 {
+        padding: 4vh;
+        gap: 4%;
+    }
+}
+
+
+/* Mobile View (Max-width 768px and below) */
+@media (max-width: 768px) {
+    /* Main Heading Size Reduction */
+    .side-heading-1 {
+        font-size:50px;
+        /* padding: 8vh 3vh 0 3vh; */
+    }
+    
+    
+    /* Image Grid: Collapse to 1 column for easier viewing on small screens */
+    .images-tab-1 {
+        grid-template-columns: 1fr; /* Single column */
+        gap: 30px; /* Increase vertical gap */
+        padding: 4vh 3vh;
+    }
+    
+    /* Option Buttons: Reduce padding and wrap if necessary */
+    .option-button-container {
+        padding: 15px 3vh 30px 3vh; 
+        gap: 10px;
+        /* Allow buttons to wrap to the next line if screen is very narrow */
+        flex-wrap: wrap; 
+    }
+    
+    .option-button {
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+}
+

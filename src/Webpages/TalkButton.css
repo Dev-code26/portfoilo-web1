@@ -1,0 +1,38 @@
+/* Base styles for the "Let's Talk" button */
+.talk-button-pill {
+    /* Layout and Shape */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 40px; 
+    border-radius: 50px; 
+    font-size:1rem;
+    font-family:'Times New Roman', Times, serif;
+    background-color: black;
+    color: white; 
+    border: 3px solid black; 
+    z-index: 10; 
+}
+
+.hand-cursor-icon {
+    margin-left: 10px;
+    font-size: 20px;
+    line-height: 1;
+    
+}
+.talk-button-pill.hover-style {
+    background-color: transparent;
+    color: black; 
+    border: 1px dashed #333; 
+}
+
+
+@media (max-width: 768px) {
+.mobile-tab{
+    display: flex;
+    justify-content: center;
+    padding-right:30px;
+}
+
+
+}

@@ -1,0 +1,53 @@
+/* Base styles for the "Let's Talk" button */
+.view-button-pill {
+    /* Layout and Shape */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 40px; 
+    border-radius: 50px; /* Creates the rounded pill shape */
+    /* Text */
+    font-size:1rem;
+    /* font-weight: bold; */
+    font-family:'Times New Roman', Times, serif;
+    /* Interaction & Transition */
+    transition: ease-in-out;
+    cursor: pointer;
+    /* Default State (The black, solid button) */
+    background-color: black;
+    color: #ffffff; 
+    border: 3px solid black; 
+    /* Ensure it's positioned on top of other content */
+    z-index: 10; 
+}
+
+/* Pseudo-element for the hand cursor icon (mimics the video's custom cursor) */
+.hand-cursor-icon {
+    margin-left: 10px;
+    /* This uses a custom font or icon for the hand */
+    /* For simplicity, we'll use a Unicode character or similar */
+    font-size: 20px;
+    line-height: 1;
+    
+}
+
+
+
+
+/* Hover/Final State (The outlined button) */
+.view-button-pill.hover-style {
+    background-color: transparent; /* Remove background color */
+    color: black; /* Change text color to black */
+    
+    /* Change border to a dashed/dotted line like in the video */
+    border: 1px dashed #333; 
+}
+
+@media (max-width: 1024px){
+.view-measure{
+    /* background-color: red; */
+    /* height:40%; */
+    display: flex;
+    /* padding-top:20vh; */
+} 
+}

@@ -1,0 +1,216 @@
+.blog-heading{
+  padding-left:15px;
+  /* background-color: red; */
+}
+
+.post-titles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  background-color: #ebe5dc;
+  padding: 3rem 8rem;
+  font-family: "Playfair Display", serif;
+}
+
+.post-info {
+  border-left: 1px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 1.5rem;
+  font-size:2.5vh;
+  /* background-color: blue; */
+}
+
+.post-info-1 {
+  border-right: 1px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 1.5rem;
+  font-size:2.5vh;
+  /* background-color: red; */
+}
+.post-info-2 {
+  border-left: 1px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 1.5rem;
+  font-size:2.5vh;
+  /* background-color: red; */
+}
+
+.post-info h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.post-info p {
+  font-size: 18px;
+  color: #555;
+  margin: 0;
+}
+
+.post-info p span {
+  margin-right: 0.8rem;
+}
+.about-tab{
+  /* background-color: red; */
+  display: flex;
+  color:rgb(82, 84, 86);
+  padding: 3rem 8rem;
+  font-family:"Open Sans", sans-serif;
+  font-size: 28px;
+  line-height: 40px;
+}
+/* --- Blog Image Grid Styles (2x2 Layout) --- */
+
+/* Container for the entire grid and its background */
+.blog-img-grid-container {
+    background-color: #ebe5dc; 
+    padding:6vh;
+    /* max-width: 1200px;  */
+    margin: 0 auto; /* Center the grid container */
+}
+
+/* The Grid Parent Container */
+.blog-img-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 15px; /* Spacing between images */
+}
+
+/* Individual Image Item */
+.blog-img-item {
+    position: relative;
+    overflow: hidden; 
+    cursor: pointer; 
+    
+    /* Aspect Ratio: ~3:2 (66% height relative to width) */
+    padding-bottom: 66%; 
+
+    /* Background Image Styling */
+    background-size: cover;      
+    background-position: center; 
+    
+    transition: transform 0.3s ease; 
+}
+
+.blog-img-item:hover {
+    transform: scale(1.01); 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+}
+
+.blog-img-grid .blog-img-item:nth-child(-n+2):hover {
+    /* Disable the zoom effect */
+    transform: scale(1.00); 
+    /* Disable the shadow effect */
+    box-shadow: none;
+    /* Optional: Remove the smooth transition, making any accidental movement immediate */
+    transition: none; 
+}
+.header-tab {
+    /* **1. Essential Positioning (Keeps it on top)** */
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%; 
+    z-index: 1001; /* Must be higher than the modal's z-index (1000) */
+    
+    background-color: rgba(235, 226, 226, 0.5); /* White background with 50% opacity */
+    
+    /* **3. The Blurry Effect (Glassmorphism)** */
+    backdrop-filter: blur(8px); /* Adjust the '8px' value to control blur intensity */
+    -webkit-backdrop-filter: blur(8px); /* For Safari compatibility */
+    
+    /* **4. Other Header Styles (Maintain your layout)** */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 30px 80px;  */
+    /* etc. */
+}
+
+/* --- Image Modal (Lightbox) Styles --- */
+
+.image-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.9); /* Dark, translucent background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Ensure it's above all other content */
+}
+
+.image-modal-content {
+    max-width: 90%;
+    max-height: 90%;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+.image-modal-content img {
+    display: block;
+    max-width: 100%;
+    max-height: 70vh; /* Limits max height to viewport height */
+    object-fit: contain; /* Ensures the whole image is visible within the bounds */
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-close-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px;
+    transition: color 0.2s;
+}
+
+.modal-close-button:hover {
+    color: #ccc;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* --- Optional Mobile Adjustments --- */
+@media (max-width: 768px) {
+    .blog-img-grid {
+        /* On small screens, stack images vertically */
+        grid-template-columns: 1fr;
+    }
+
+    .about-tab{
+  background-color:#ebe5dc;
+  display: flex;
+  color:rgb(82, 84, 86);
+  padding: 1rem 2rem;
+  font-family:"Open Sans", sans-serif;
+  font-size: 18px;
+  /* line-height: 40px; */
+}
+}
+
+
+
+/* ✅ Responsive for smaller screens */
+@media (max-width: 1024px) {
+  .post-titles {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .post-titles {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+}
+

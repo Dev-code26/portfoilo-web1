@@ -1,0 +1,40 @@
+.product-list-container {
+  /* Set the background and height for the section */
+  background-color: #EBE5DC; /* Matching your Webpage.css background */
+  min-height: 40vh; /* Give it some vertical space */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-swap-area {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logo-icon-swap {
+  width: 40px; /* Size of the icon */
+  height: auto;
+  margin-right: 15px;
+  /* Note: For a smoother graphic transition, ensure your icons are loaded correctly. */
+}
+
+.logo-text-swap {
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  
+  /* Apply a smooth color transition */
+  transition: color 0.3s ease-in-out; 
+}
+
+/* Initial Text Color (Grey) */
+.text-initial {
+  color: #707070; 
+}
+
+/* Hover Text Color (Black) */
+.text-hover {
+  color: #2c2c2c; 
+}

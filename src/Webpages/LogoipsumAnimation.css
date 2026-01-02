@@ -1,0 +1,103 @@
+/* --- Outer Wrapper (Sets Background/Position) --- */
+.logo-animation-section {
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+    padding: 100px 0;
+    background-color: #e5e4d9; /* Light beige background */
+}
+
+/* --- Base Logo Container (Handles the Fade-in and Cursor) --- */
+.logoipsum-animation-wrapper {
+    cursor: pointer; 
+    
+    /* Initial state for the fade-in and sliding effect */
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+/* 1. Initial Fade-in/Slide-in Effect */
+.logoipsum-animation-wrapper.fade-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* 2. Main Logo Unit (Handles the Transition on Click) */
+.logoipsum-animation {
+    display: flex;
+    align-items: center;
+    font-family: sans-serif;
+    
+    /* Transition for position/translation when toggled (0.3s matches video speed) */
+    transition: transform 0.3s ease-out; 
+}
+
+/* --- ACTIVE STATE: SHIFT TO THE RIGHT --- */
+.logoipsum-animation.active {
+    /* Shifts the logo right to match the video positioning */
+    transform: translateX(45px); 
+}
+
+
+/* --- Icon Styling (Instant Swap, Smooth Color Change) --- */
+
+.logo-icon-box {
+    margin-right: 15px;
+    height: 40px;
+    width: 40px;
+    /* Transition for the icon color */
+    transition: color 0.3s ease-in-out; 
+}
+
+/* Icon (SVG) default color (Grey) */
+.logo-icon-box svg {
+    color: #6a6a6a; 
+}
+
+/* --- ACTIVE STATE: ICON COLOR CHANGE (to Black) --- */
+.logoipsum-animation.active .logo-icon-box svg {
+    color: #000000; 
+}
+
+/* --- Text Container (Holds the two text spans) --- */
+.logo-text-container {
+    position: relative;
+    /* Set dimensions to ensure container doesn't collapse during transition */
+    width: 200px; /* Adjust width to fit both text states */
+    height: 40px;
+}
+
+/* Base styles for all text spans */
+.logo-text-container span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 3rem; 
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    /* Smooth fade transition */
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Classes to control visibility and style */
+.logo-text-container .visible {
+    opacity: 1;
+}
+
+.logo-text-container .hidden {
+    opacity: 0;
+}
+
+
+/* --- STATE 1: Default/Grey Text --- */
+.logo-text-container .text-default {
+    color: #6a6a6a; /* Grey color */
+    text-transform: uppercase;
+}
+
+/* --- STATE 2: Active/Black Text --- */
+.logo-text-container .text-active {
+    color: #000000; /* Black color */
+    text-transform: lowercase;
+}

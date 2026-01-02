@@ -1,0 +1,621 @@
+
+.Home-tab {
+  background-color: #ebe5dc;
+  height: 100vh;
+}
+
+.header-tab {
+  height: 10vh;
+  width: 100%;
+  font-family: Poppins, sans-serif;
+  padding: 0 6vh;
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(238, 228, 228, 0.15);
+  backdrop-filter: blur(5px);
+}
+
+.header-tab-2 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 3rem;
+  font-family: Lora, serif;
+}
+
+.header-tab-2 span {
+  position: relative;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.header-tab-2 span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px; 
+  background-color: #000;
+  /* Initial State: Shrinks the line to zero width */
+  transform: scaleX(0);
+  /* Ensures the line grows from the center outwards */
+  transform-origin: left;
+  /* Makes the growth animation smooth */
+  transition: transform 0.3s ease-in-out;
+}
+
+/* 3. Animate the Line on Hover */
+.header-tab-2 span:hover::after {
+  transform: scaleX(1);
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.2rem;
+}
+
+.logos svg {
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.logos svg:hover {
+  opacity: 0.6;
+}
+
+.side-heading {
+  padding: 12vh 6vh 0 6vh;
+  height: 250px;
+  font-size: 4rem;
+  display: flex;
+  align-items: center;
+  /* background-color: red; */
+}
+
+/* .side-heading-2 {
+  width:50%;
+  font-size: 2rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  flex-direction: column;
+  padding: 40px;
+  background-color: red;
+} */
+
+.talk-button {
+  width: 10%;
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+}
+
+.images-tab {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+  margin: 0 auto;
+  padding: 6vh;
+  background-color: #ebe5dc;
+}
+
+.ii {
+  height: auto;
+  overflow: hidden;
+  width: 100%;
+  ;
+}
+
+.ii img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: flex;
+  overflow: hidden;
+  transition: transform 0.4s ease-in-out;
+  transform-origin: center;
+}
+
+.ii img:hover {
+  transform: scale(1.1);
+}
+
+
+.view-button {
+  
+  background-color: #ebe5dc;
+
+}
+.talk {
+  display: none;
+}
+.table-view {
+  background-color: #ebe5dc;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px 40px;
+  padding: 40px;
+}
+
+.table-card {
+  text-align: left;
+  background-color: #ebe5dc;
+}
+
+.table-number {
+  font-weight: 500;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.table-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.table-icon {
+  font-size: 3vw;
+  padding: 10px;
+  color: #c2b7a6;
+  flex-shrink: 0;
+}
+
+.table-text-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.table-title {
+  font-size: 32px;
+  font-style: italic;
+  color: #b5ab9d;
+  margin-bottom: 8px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.table-text {
+  color: #525456;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+.split-tab {
+  background-color: #ebe5dc;
+}
+
+.split-bar {
+  padding-left: 6vh;
+  height: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 48px;
+}
+
+.experience-tab {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  padding: 6vh;
+}
+
+.experience-box {
+  background-color: transparent;
+  padding: 40px;
+}
+.experience-box-1 {
+  background-color: transparent;
+  padding: 40px;
+  border-left: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+.experience-box-2 {
+  background-color: transparent;
+  padding: 40px;
+  border-right: 1px solid #000000;
+  border-bottom: 1px solid black;
+}
+
+.year {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 12px;
+}
+
+.desc {
+  font-size: 18px;
+  color: #333;
+  max-width: 90%;
+}
+
+.mail-tab {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20%;
+  background-color: #ebe5dc;
+}
+
+.mail-id {
+  padding-left: 6vh;
+  font-size: 80px;
+  font-style: italic;
+  color: #b5ab9d;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.address-bar {
+  height: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ebe5dc;
+}
+
+.address-tab {
+  padding-left: 6vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  color: #b5ab9d;
+}
+
+
+.Back-top {
+
+ padding: 20px;
+ font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+ Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+ cursor: pointer; 
+}
+.Back-top span {
+  /* 1. Essential: Sets the span as the reference for the absolute underline */
+  position: relative;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* 2. Create the Invisible Underline */
+.Back-top span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px; 
+  background-color: #000;
+
+  /* Initial State: Shrinks the line to zero width */
+  transform: scaleX(0);
+  /* Ensures the line grows from the center outwards */
+  transform-origin: left;
+  /* Makes the growth animation smooth */
+  transition: transform 0.3s ease-in-out;
+}
+
+.Back-top span:hover::after {
+  transform: scaleX(1);
+}
+
+
+.mobile-view {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .header-tab {
+    height: 10vh;
+    width: 100%;
+    font-family: Poppins, sans-serif;
+    padding: 0 6vh;
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  .header-tab-2 {
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .side-heading {
+    font-size: 3.5rem;
+    padding-top: 10vh;
+  }
+
+  .side-heading-2 {
+    width: 60%;
+    font-size: 1.5rem;
+  }
+
+  .images-tab {
+    grid-template-columns: 1fr;
+  }
+
+  .table-view {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+
+  .table-text-content {
+    width: 100%;
+  }
+
+  .experience-tab {
+    grid-template-columns: 1fr;
+  }
+
+  .mail-id {
+    font-size: 50px;
+  }
+
+  .side-heading-2 {
+    display: flex;
+    flex-direction: column;
+  }
+  .talk {
+    display: flex;
+    width: 100%;
+    padding-top: 25px;
+    justify-content: flex-start;
+  }
+  .talk-button-area {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  /* 1. Header Layout: NARU (Left) | Toggle (Center) | Logos (Right) */
+  .header-tab {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 10vh;
+    padding: 0 6vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000; /* Ensure header is on top of everything */
+    /* Remove unnecessary mobile-view styling on the header itself */
+    background-color: rgba(255,255,255,0.15 ); 
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+/* .custom-cursor-image{
+  display: none;
+} */
+  .header-tab-2 {
+    display: none;
+  }
+
+  .logos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.2rem;
+    justify-content: space-around;
+    z-index: 1001; 
+  }
+.view-button{
+  display: none;
+}
+.side-heading{
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+
+}
+  /* 4. Style and Position the Centered Menu Toggle */
+  .center-menu-toggle {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1001; /* Must be above the overlay */
+
+    /* Center horizontally using absolute positioning relative to .header-tab */
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100%;
+    padding: 0;
+  }
+
+  /* Custom Hamburger Icon Styling (Two lines) */
+  .hamburger-icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 28px;
+    height: 20px;
+  }
+
+  .hamburger-icon .bar {
+    width: 100%;
+    height: 2px;
+    background-color: #000;
+    margin: 3px 0;
+    transition: all 0.3s ease;
+  }
+
+  .center-menu-toggle .close-icon {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  .mobile-nav-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 50vh;
+    background-color: #ebe5dc;
+    backdrop-filter: blur(12px);
+    z-index: 999; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    opacity: 0;
+    animation: fadeIn 0.3s forwards;
+  }
+
+  .mobile-nav-overlay span {
+    font-size: 1rem;
+    font-family: Lora, serif;
+    position: relative;
+    cursor: pointer;
+  }
+
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+    }
+  }
+
+  .side-heading {
+    font-size: 2.2rem;
+    flex-direction: column;
+    padding: 10vh 4vh 0 4vh;
+  }
+
+  .side-heading-2 {
+    width: 100%;
+    font-size: 1.2rem;
+    align-items: flex-start;
+    padding-left: 0px;
+  }
+
+  .images-tab {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .table-view {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 20px;
+  }
+
+  .table-title {
+    font-size: 24px;
+  }
+
+  .table-text {
+    font-size: 1rem;
+  }
+
+  .table-icon {
+    font-size: 2rem;
+    padding: 20px;
+    color: #c2b7a6;
+    flex-shrink: 0;
+  }
+
+  .table-number {
+    font-weight: 500;
+    width: 25%;
+    justify-content: center;
+    display: flex;
+  }
+
+  .split-bar {
+    font-size: 28px;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .experience-tab {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .mail-id {
+    font-size: 32px;
+    text-align: center;
+    padding: 0;
+  }
+
+  .address-bar {
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+    text-align: center;
+  }
+
+  .address-tab {
+    padding-left: 0;
+  }
+
+  .view-button {
+    height: 45%;
+  }
+
+  .Back-top {
+    background-color: #ebe5dc;
+  }
+
+  .mobile-view {
+    display: flex;
+    font-size: 28px;
+    justify-content: center;
+  }
+
+  .ex-tab {
+    display: none;
+  }
+
+  .experience-box-1 {
+    background-color: transparent;
+    padding: 40px;
+    border-left: 1px solid #ebe5dc;
+    border-right: 1px solid rgb(0, 0, 0);
+    border-bottom: 1px solid black;
+  }
+
+  .experience-box-2 {
+    background-color: transparent;
+    padding: 40px;
+    border-right: 1px solid #ebe5dc;
+    border-left: 1px solid rgb(0, 0, 0);
+    border-bottom: 1px solid black;
+  }
+}
+
+/* 6. Ensure the mobile toggle is hidden on desktop/tablet */
+@media (min-width: 769px) {
+  .center-menu-toggle {
+    display: none;
+  }
+}
